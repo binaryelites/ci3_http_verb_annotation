@@ -1,0 +1,11 @@
+<?php
+defined('BASEPATH') OR exit('No direct script access allowed');
+
+$config['enable_hooks'] = TRUE;
+
+$hook['pre_controller'] = [
+    'class'    => 'HttpMethodAnnotationEnforcer',
+    'function' => 'enforce',
+    'filename' => 'HttpMethodAnnotationEnforcer.php',
+    'filepath' => 'hooks',
+];
