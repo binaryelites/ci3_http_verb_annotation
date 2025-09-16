@@ -107,27 +107,27 @@ $route['api/debug']       = 'api/debug';         // → @Any
 $route['api/legacy']      = 'api/legacy';        // → unrestricted
 ```
 
-### 🧪 Testing with cURL
+### 🧪 Testing with cURL ###
 
-curl -X GET http://yoursite.com/api/user/123
-# → "Showing user 123"
+curl -X GET http://yoursite.com/api/user/123<br />
+→ "Showing user 123"
 
-curl -X POST http://yoursite.com/api/save
-# → "POST: Creating or updating resource"
+curl -X POST http://yoursite.com/api/save<br />
+→ "POST: Creating or updating resource"
 
-curl -X DELETE http://yoursite.com/api/save
-# → "Method Not Allowed: DELETE. Allowed methods: POST, PUT"
+curl -X DELETE http://yoursite.com/api/save<br />
+→ "Method Not Allowed: DELETE. Allowed methods: POST, PUT"
 
-curl -X OPTIONS http://yoursite.com/api/debug
-# → "Received OPTIONS"
+curl -X OPTIONS http://yoursite.com/api/debug<br />
+→ "Received OPTIONS"
 
-curl -X TRACE http://yoursite.com/api/legacy
-# → "Any method allowed"
+curl -X TRACE http://yoursite.com/api/legacy<br />
+→ "Only GET method allowed"
 
 
-### 🛡️ Safety & Edge Cases
-## ✅ CLI Safe — skips enforcement if $_SERVER['REQUEST_METHOD'] not set
-## ✅ File Safe — checks if controller file exists before loading
-## ✅ Method Safe — skips if method doesn’t exist
-## ✅ Logging — logs missing files or reflection errors
-## ✅ No Breaking — if anything fails, lets CodeIgniter handle 404
+### 🛡️ Safety & Edge Cases<br />
+ ✅ CLI Safe — skips enforcement if $_SERVER['REQUEST_METHOD'] not set<br />
+ ✅ File Safe — checks if controller file exists before loading<br />
+ ✅ Method Safe — skips if method doesn’t exist<br />
+ ✅ Logging — logs missing files or reflection errors<br />
+ ✅ No Breaking — if anything fails, lets CodeIgniter handle 404<br />
