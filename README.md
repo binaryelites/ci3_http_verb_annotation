@@ -87,7 +87,7 @@ public function debug()
 
 → Allows GET, POST, PUT, DELETE, OPTIONS, etc.
 
-### 4. No Annotation = No Restriction
+### 4. ❗ No Annotation? → GET Only (Secure Default!)
 ```php
 public function legacy()
 {
@@ -95,7 +95,8 @@ public function legacy()
 }
 ```
 
-→ No annotation → hook skips enforcement → all methods allowed.
+→ Only GET allowed — even though no annotation is present.<br />
+→ Trying POST, PUT, etc. → 405 Method Not Allowed. Allowed: GET <br />
 
 ### 🧭 Routing (Unchanged)
 
